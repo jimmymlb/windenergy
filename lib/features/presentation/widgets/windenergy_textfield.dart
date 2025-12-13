@@ -4,14 +4,18 @@ import 'package:windenergy/ui/couleurs.dart';
 
 class WindenergyTextField extends StatelessWidget {
   final String hintText;
+  final String labelText;
   final bool obscureText;
+  final Icon? prefixIcon;
   final bool enabled;
   TextEditingController? controller;
 
   WindenergyTextField({
     super.key,
     this.hintText = "",
+    this.labelText = "",
     this.controller,
+    this.prefixIcon,
     this.obscureText = false,
     this.enabled = true,
   });
@@ -30,6 +34,8 @@ class WindenergyTextField extends StatelessWidget {
           borderSide: BorderSide(color: couleurSecondaire),
         ),
         hintText: hintText,
+        labelText: labelText,
+        prefixIcon: prefixIcon,
         hintStyle: GoogleFonts.inter(color: couleurPrincipale, fontSize: 14),
       ),
     );
